@@ -1,0 +1,630 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Be Eternal — Digital Growth that Lasts</title>
+  <meta name="description" content="Be Eternal: SEO, Content, Social, Landing Pages, Gift Pages & Google Ads. Full-service digital growth with measurable ROI." />
+
+  <!-- REPLACE LINKS: placeholder links use https://example.com - search for "REPLACE_LINK" comments and replace with your real URLs -->
+
+  <!-- Open Graph (edit image url after uploading logo) -->
+  <meta property="og:title" content="Be Eternal — Digital Growth that Lasts" />
+  <meta property="og:description" content="SEO, Content, Social, Landing Pages, Gift Pages & Google Ads." />
+  <meta property="og:image" content="/logo-og.png" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: { sans:['Inter', 'ui-sans-serif', 'system-ui'] },
+          colors: {
+            bePrimary: 'var(--be-primary)',
+            beAccent: 'var(--be-accent)'
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root{
+      --be-primary: #2e3f77; /* primary */
+      --be-accent: #762fd2;  /* accent */
+      --muted: #6b7280;
+      --glass-border: rgba(255,255,255,0.5);
+    }
+
+    html,body{height:100%;}
+    body{background:white;color:#0f172a;-webkit-font-smoothing:antialiased;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+
+    /* glass cards */
+    .glass{background:linear-gradient(180deg, rgba(255,255,255,0.86), rgba(255,255,255,0.74));-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border:1px solid var(--glass-border);}
+
+    /* reveal on scroll */
+    .reveal{opacity:0;transform:translateY(12px);transition:opacity .55s ease, transform .55s ease;will-change:opacity,transform}
+    .reveal.is-visible{opacity:1;transform:none}
+
+    /* tilt card - 3d effect */
+    .tilt-card{transform-style:preserve-3d;transition:transform .35s cubic-bezier(.2,.9,.2,1),box-shadow .35s;will-change:transform}
+    .tilt-card:hover{box-shadow:0 14px 32px rgba(2,6,23,0.08);}
+    .tilt-inner{transform-style:preserve-3d}
+    .tilt-layer{transition:transform .35s cubic-bezier(.2,.9,.2,1);}
+
+    /* hero float animation */
+    @keyframes floaty{0%{transform:translateY(0);}50%{transform:translateY(-10px);}100%{transform:translateY(0);}}
+    .floaty{animation:floaty 6s ease-in-out infinite}
+
+    /* separator - reduced spacing */
+    .section-gap{height:32px}
+    @media (min-width:1024px){ .section-gap{height:48px} }
+
+    /* small focus ring */
+    .focus-ring:focus{outline:none;box-shadow:0 0 0 6px rgba(14,165,164,0.08);border-radius:8px}
+
+    /* decorative blobs */
+    .blob{position:absolute;border-radius:9999px;filter:blur(28px);opacity:.22;mix-blend-mode:screen}
+
+    /* responsive tweaks for illustrations */
+    .ill-hero{max-width:520px}
+    .ill-service{height:72px;width:100%;max-width:140px}
+
+    /* accessibility small text */
+    .edit-note{font-size:.8rem;color:var(--muted)}
+
+    /* ensure images don't overflow */
+    img{max-width:100%;height:auto}
+
+    /* clickable tile styling */
+    .tile-link{display:block;text-decoration:none;color:inherit}
+    .clickable-tile{cursor:pointer}
+    .clickable-tile:focus{outline:none;box-shadow:0 8px 24px rgba(2,6,23,0.06);}
+    .tile-actions a{white-space:nowrap}
+  </style>
+</head>
+
+<body class="antialiased">
+  <main class="max-w-7xl mx-auto px-6 lg:px-8">
+
+    <!-- Header -->
+    <header class="flex items-center justify-between py-4">
+      <div class="flex items-center gap-4">
+        <img src="logo.png" alt="Be Eternal logo" class="h-12 w-auto" />
+        <div class="hidden sm:block">
+          <p class="text-sm font-semibold">Be Eternal</p>
+          <p class="text-xs text-gray-500">Digital growth that lasts</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-3">
+        <!-- REPLACE_LINK: change href to your quote page -->
+        <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-bePrimary text-white shadow focus-ring">Get a quote</a>
+        <!-- REPLACE_LINK: change href to services or external page -->
+        <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg border border-gray-200 text-sm">Our services</a>
+      </div>
+    </header>
+
+    <!-- HERO -->
+    <section id="hero" class="relative grid grid-cols-1 lg:grid-cols-12 items-center gap-6 min-h-[64vh] pt-6 pb-8">
+      <div class="absolute -right-28 -top-12 w-44 h-44 bg-[var(--be-primary)] rounded-full blob"></div>
+      <div class="absolute -left-28 -bottom-12 w-60 h-60 bg-[var(--be-accent)] rounded-full blob"></div>
+
+      <div class="lg:col-span-6 space-y-4">
+        <p class="text-xs uppercase text-gray-500 tracking-widest">Full-stack frontend • SEO • Content • Social</p>
+        <h1 class="text-3xl sm:text-4xl lg:text-5xl font-extrabold leading-tight">Be Eternal — <span class="text-bePrimary">Build</span> growth that lasts.</h1>
+        <p class="text-base text-gray-700 max-w-2xl">We design and deliver measurable digital growth: SEO, content systems, high-converting landing pages, gift experiences and paid media — everything your brand needs to scale sustainably.</p>
+
+        <div class="flex flex-wrap gap-3 mt-3">
+          <!-- REPLACE_LINK -->
+          <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-bePrimary text-white font-semibold shadow hover:scale-103 transform transition">Start a project</a>
+          <!-- REPLACE_LINK -->
+          <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2 rounded-full border hover:scale-103 transform transition">Explore services</a>
+        </div>
+
+        <div class="mt-4 grid grid-cols-2 sm:grid-cols-4 gap-2 text-sm text-gray-600">
+          <div class="flex items-start gap-2">
+            <div class="p-2 rounded-md bg-bePrimary/10">
+              <svg class="w-4 h-4 text-bePrimary" viewBox="0 0 24 24" fill="none"><path d="M3 8l7.5 5L18 8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="font-semibold">SEO</div>
+              <div class="text-xs">On/Off/Technical</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-2">
+            <div class="p-2 rounded-md bg-beAccent/10">
+              <svg class="w-4 h-4 text-beAccent" viewBox="0 0 24 24" fill="none"><path d="M12 6v12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="font-semibold">Content</div>
+              <div class="text-xs">Strategy & Writing</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-2">
+            <div class="p-2 rounded-md bg-gray-100">
+              <svg class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="font-semibold">Social</div>
+              <div class="text-xs">Campaigns & Creatives</div>
+            </div>
+          </div>
+
+          <div class="flex items-start gap-2">
+            <div class="p-2 rounded-md bg-gray-100">
+              <svg class="w-4 h-4 text-gray-600" viewBox="0 0 24 24" fill="none"><path d="M3 3v18h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M7 7h10v10H7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div>
+              <div class="font-semibold">Ads</div>
+              <div class="text-xs">Google & Meta</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="edit-note mt-3">Tip: Replace <code>logo.svg</code> and update colors in <code>:root</code> to match brand. All tiles/buttons open external links in a new tab; replace the placeholder links (https://example.com) with actual targets.</p>
+      </div>
+
+      <!-- hero illustration -->
+      <div class="lg:col-span-6 flex items-center justify-center">
+        <svg class="ill-hero floaty" viewBox="0 0 800 520" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration representing digital growth">
+          <defs>
+            <linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="var(--be-primary)"/><stop offset="1" stop-color="var(--be-accent)"/></linearGradient>
+            <filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="18" result="b"/></filter>
+          </defs>
+          <rect x="0" y="0" width="800" height="520" rx="20" fill="white" stroke="rgba(0,0,0,0.03)"/>
+          <g transform="translate(40,30)">
+            <circle cx="130" cy="120" r="90" fill="url(#g1)" opacity="0.12" filter="url(#s)" />
+            <rect x="250" y="30" width="330" height="200" rx="16" fill="#fff" stroke="rgba(0,0,0,0.04)"/>
+            <rect x="280" y="58" width="280" height="20" rx="8" fill="rgba(0,0,0,0.06)"/>
+            <g transform="translate(60,220)">
+              <rect x="0" y="0" width="200" height="120" rx="12" fill="white" stroke="rgba(0,0,0,0.04)"/>
+              <circle cx="40" cy="40" r="28" fill="url(#g1)" opacity="0.9"/>
+            </g>
+            <path d="M8 200 C120 120, 300 120, 420 200" stroke="url(#g1)" stroke-width="10" stroke-linecap="round" opacity="0.9" fill="none" />
+          </g>
+        </svg>
+      </div>
+    </section>
+
+    <div class="section-gap"></div>
+
+    <!-- SERVICES -->
+    <section id="services" class="py-12">
+      <div class="max-w-4xl mx-auto text-center reveal">
+        <h2 class="text-2xl lg:text-3xl font-extrabold">Services we deliver</h2>
+        <p class="mt-2 text-gray-600">A full-stack approach covering every stage of growth — strategy, execution and scale.</p>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <!-- SEO (clickable tile as div to allow inner buttons) -->
+        <div class="tile-link clickable-tile p-5 glass rounded-2xl shadow-lg reveal tilt-card" data-href="https://example.com" data-delay="0.05" role="link" tabindex="0">
+          <div class="tilt-inner">
+            <div class="flex items-start gap-4">
+              <div class="ill-service" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="ill-service" xmlns="http://www.w3.org/2000/svg" role="img">
+                  <defs><linearGradient id="sg1" x1="0" x2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset="1" stop-color="#7c3aed"/></linearGradient></defs>
+                  <rect x="6" y="26" width="108" height="76" rx="10" fill="#fff" stroke="rgba(0,0,0,0.04)"/>
+                  <circle cx="34" cy="62" r="18" fill="url(#sg1)" opacity="0.95"/>
+                  <path d="M70 44h30" stroke="rgba(0,0,0,0.06)" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold">SEO — Full stack</h3>
+                <p class="text-sm text-gray-600">On-page, Off-page, Technical, Emerging & Geo/AEO</p>
+              </div>
+            </div>
+
+            <div class="mt-3 text-sm text-gray-700">
+              <ul class="list-disc pl-5 space-y-1">
+                <li><strong>On-page:</strong> keyword mapping, meta & schema</li>
+                <li><strong>Off-page:</strong> outreach, link acquisition</li>
+                <li><strong>Technical:</strong> Core Web Vitals & indexing</li>
+              </ul>
+            </div>
+
+            <div class="mt-3 flex items-center gap-3 tile-actions">
+              <!-- REPLACE_LINK: case study -->
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="ml-auto px-3 py-2 rounded-md bg-bePrimary text-white focus-ring">View case</a>
+              <!-- REPLACE_LINK: start project -->
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-md border text-sm">Start Project</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Content -->
+        <div class="tile-link clickable-tile p-5 glass rounded-2xl shadow-lg reveal tilt-card" data-href="https://example.com" data-delay="0.09" role="link" tabindex="0">
+          <div class="tilt-inner">
+            <div class="flex items-start gap-4">
+              <div class="ill-service" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="ill-service" xmlns="http://www.w3.org/2000/svg" role="img">
+                  <defs><linearGradient id="cg1" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs>
+                  <rect x="10" y="18" width="100" height="84" rx="10" fill="#fff" stroke="rgba(0,0,0,0.04)"/>
+                  <rect x="24" y="34" width="72" height="10" rx="5" fill="rgba(0,0,0,0.06)"/>
+                  <rect x="24" y="52" width="52" height="8" rx="4" fill="rgba(0,0,0,0.04)"/>
+                  <circle cx="92" cy="80" r="10" fill="url(#cg1)"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold">Content Development</h3>
+                <p class="text-sm text-gray-600">Strategy, long-form, e-books, email flows & AI tooling</p>
+              </div>
+            </div>
+
+            <div class="mt-3 text-sm text-gray-700">
+              <ul class="list-disc pl-5 space-y-1">
+                <li>Content pillars & editorial calendar</li>
+                <li>Blogs, e-books, email sequences, website copy</li>
+                <li>AI-assisted bulk content & quality control</li>
+              </ul>
+            </div>
+
+            <div class="mt-3 flex items-center gap-3 tile-actions">
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="ml-auto px-3 py-2 rounded-md bg-bePrimary text-white focus-ring">See samples</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-md border text-sm">Request quote</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Social -->
+        <div class="tile-link clickable-tile p-5 glass rounded-2xl shadow-lg reveal tilt-card" data-href="https://example.com" data-delay="0.12" role="link" tabindex="0">
+          <div class="tilt-inner">
+            <div class="flex items-start gap-4">
+              <div class="ill-service" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="ill-service" xmlns="http://www.w3.org/2000/svg" role="img">
+                  <rect x="10" y="20" width="100" height="80" rx="10" fill="#fff" stroke="rgba(0,0,0,0.04)"/>
+                  <path d="M30 46c6 8 14 10 28 8" stroke="#06b6d4" stroke-width="6" stroke-linecap="round"/>
+                  <circle cx="86" cy="46" r="10" fill="#7c3aed"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold">Social Media Marketing</h3>
+                <p class="text-sm text-gray-600">Campaigns, creatives, growth & paid social</p>
+              </div>
+            </div>
+
+            <div class="mt-3 text-sm text-gray-700">
+              <ul class="list-disc pl-5 space-y-1">
+                <li>Campaign strategy & execution</li>
+                <li>Graphic templates, carousels & short video scripts</li>
+                <li>Meta Ads: setup, creatives & optimization</li>
+              </ul>
+            </div>
+
+            <div class="mt-3 flex items-center gap-3 tile-actions">
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="ml-auto px-3 py-2 rounded-md bg-bePrimary text-white focus-ring">View campaigns</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-md border text-sm">Start trial</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gift pages -->
+        <div class="tile-link clickable-tile p-5 glass rounded-2xl shadow-lg reveal tilt-card" data-href="https://example.com" data-delay="0.15" role="link" tabindex="0">
+          <div class="tilt-inner">
+            <div class="flex items-start gap-4">
+              <div class="ill-service" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="ill-service" xmlns="http://www.w3.org/2000/svg" role="img">
+                  <rect x="12" y="28" width="96" height="64" rx="10" fill="#fff" stroke="rgba(0,0,0,0.04)"/>
+                  <path d="M30 28c4-10 18-18 30-6 12-12 26-4 30 6" stroke="url(#g1)" stroke-width="6" stroke-linecap="round" fill="none"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold">Gift Webpages</h3>
+                <p class="text-sm text-gray-600">Micro-sites for gifting experiences — shareable & embeddable</p>
+              </div>
+            </div>
+
+            <div class="mt-3 text-sm text-gray-700">
+              <p>Customizable templates, animated reveals and secure redemption flows for delightful gifting experiences.</p>
+            </div>
+
+            <div class="mt-3 flex items-center gap-3 tile-actions">
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="ml-auto px-3 py-2 rounded-md bg-bePrimary text-white focus-ring">Demo gift page</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-md border text-sm">Learn more</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Landing pages -->
+        <div class="tile-link clickable-tile p-5 glass rounded-2xl shadow-lg reveal tilt-card" data-href="https://example.com" data-delay="0.18" role="link" tabindex="0">
+          <div class="tilt-inner">
+            <div class="flex items-start gap-4">
+              <div class="ill-service" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="ill-service" xmlns="http://www.w3.org/2000/svg" role="img">
+                  <rect x="10" y="20" width="100" height="80" rx="10" fill="#fff" stroke="rgba(0,0,0,0.04)"/>
+                  <path d="M22 60h76" stroke="#06b6d4" stroke-width="6" stroke-linecap="round"/>
+                  <rect x="24" y="36" width="40" height="8" rx="4" fill="rgba(0,0,0,0.06)"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold">Landing Pages</h3>
+                <p class="text-sm text-gray-600">Conversion-first, A/B ready, analytics-ready</p>
+              </div>
+            </div>
+
+            <div class="mt-3 text-sm text-gray-700">
+              <p>Fast, accessible pages with analytics, heatmaps and A/B testing integration.</p>
+            </div>
+
+            <div class="mt-3 flex items-center gap-3 tile-actions">
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="ml-auto px-3 py-2 rounded-md bg-bePrimary text-white focus-ring">Launch page</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-md border text-sm">Templates</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Google Ads -->
+        <div class="tile-link clickable-tile p-5 glass rounded-2xl shadow-lg reveal tilt-card" data-href="https://example.com" data-delay="0.21" role="link" tabindex="0">
+          <div class="tilt-inner">
+            <div class="flex items-start gap-4">
+              <div class="ill-service" aria-hidden="true">
+                <svg viewBox="0 0 120 120" class="ill-service" xmlns="http://www.w3.org/2000/svg" role="img">
+                  <rect x="8" y="26" width="104" height="68" rx="10" fill="#fff" stroke="rgba(0,0,0,0.04)"/>
+                  <circle cx="36" cy="60" r="18" fill="url(#g1)"/>
+                  <path d="M66 48h28" stroke="rgba(0,0,0,0.06)" stroke-width="6" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <div>
+                <h3 class="text-lg font-semibold">Google Ads</h3>
+                <p class="text-sm text-gray-600">Search, Display & Performance Max</p>
+              </div>
+            </div>
+
+            <div class="mt-3 text-sm text-gray-700">
+              <ul class="list-disc pl-5 space-y-1">
+                <li>Keyword research & structure</li>
+                <li>Creative & landing page alignment</li>
+                <li>Conversion tracking & ROAS optimization</li>
+              </ul>
+            </div>
+
+            <div class="mt-3 flex items-center gap-3 tile-actions">
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="ml-auto px-3 py-2 rounded-md bg-bePrimary text-white focus-ring">Audit my account</a>
+              <a href="https://example.com" target="_blank" rel="noopener noreferrer" class="px-3 py-2 rounded-md border text-sm">Request plan</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <div class="section-gap"></div>
+
+    <!-- CASE STUDIES / PORTFOLIO -->
+    <section id="work" class="py-12">
+      <div class="max-w-6xl mx-auto text-center reveal">
+        <h2 class="text-2xl lg:text-3xl font-extrabold">Selected case studies</h2>
+        <p class="mt-2 text-gray-600">Short summaries showing the problems, actions and measurable results.</p>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="p-5 bg-white rounded-2xl shadow-md reveal tilt-card" data-delay="0.05" role="link" tabindex="0" data-href="https://example.com">
+          <svg class="mb-3" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="120" height="80" rx="12" fill="url(#g1)"/></svg>
+          <h3 class="font-semibold">E‑commerce SEO uplift</h3>
+          <p class="text-sm text-gray-600 mt-2">+120% organic revenue in 6 months through technical fixes and content clusters.</p>
+        </div>
+        <div class="p-5 bg-white rounded-2xl shadow-md reveal tilt-card" data-delay="0.09" role="link" tabindex="0" data-href="https://example.com">
+          <svg class="mb-3" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="120" height="80" rx="12" fill="#f3f4f6"/></svg>
+          <h3 class="font-semibold">B2B content & demand gen</h3>
+          <p class="text-sm text-gray-600 mt-2">Lead quality improved 3x after launching pillar pages and gated e-books.</p>
+        </div>
+        <div class="p-5 bg-white rounded-2xl shadow-md reveal tilt-card" data-delay="0.12" role="link" tabindex="0" data-href="https://example.com">
+          <svg class="mb-3" viewBox="0 0 120 80" xmlns="http://www.w3.org/2000/svg"><rect x="0" y="0" width="120" height="80" rx="12" fill="#fff" stroke="rgba(0,0,0,0.04)"/></svg>
+          <h3 class="font-semibold">Gift page campaign</h3>
+          <p class="text-sm text-gray-600 mt-2">Viral gifting microsite achieved 40k shares and strong conversion.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-gap"></div>
+
+    <!-- PROCESS -->
+    <section class="py-12 bg-gray-50">
+      <div class="max-w-4xl mx-auto text-center reveal">
+        <h2 class="text-2xl font-extrabold">How we work</h2>
+        <p class="mt-2 text-gray-600">A simple, measurable workflow we run for every project.</p>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div class="p-5 bg-white rounded-2xl shadow-md reveal tilt-card" data-delay="0.05" role="link" tabindex="0" data-href="https://example.com">
+          <div class="text-bePrimary font-semibold mb-1">01 — Discover</div>
+          <h4 class="font-bold">Research & Audit</h4>
+          <p class="text-sm text-gray-600 mt-2">Technical audits, market research, and content gap analysis.</p>
+        </div>
+        <div class="p-5 bg-white rounded-2xl shadow-md reveal tilt-card" data-delay="0.09" role="link" tabindex="0" data-href="https://example.com">
+          <div class="text-beAccent font-semibold mb-1">02 — Build</div>
+          <h4 class="font-bold">Implement & Create</h4>
+          <p class="text-sm text-gray-600 mt-2">Site builds, content production, campaign setup and tracking.</p>
+        </div>
+        <div class="p-5 bg-white rounded-2xl shadow-md reveal tilt-card" data-delay="0.12" role="link" tabindex="0" data-href="https://example.com">
+          <div class="text-gray-700 font-semibold mb-1">03 — Grow</div>
+          <h4 class="font-bold">Measure & Scale</h4>
+          <p class="text-sm text-gray-600 mt-2">Reporting, testing and continuous optimization for growth.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-gap"></div>
+
+    <!-- TESTIMONIALS -->
+    <section class="py-12">
+      <div class="max-w-4xl mx-auto text-center reveal">
+        <h2 class="text-2xl font-extrabold">Client feedback</h2>
+        <p class="mt-2 text-gray-600">What partners say about working with us.</p>
+      </div>
+
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+        <div class="p-5 bg-white rounded-2xl shadow-md reveal tilt-card" data-delay="0.05" role="link" tabindex="0" data-href="https://example.com">“Be Eternal completely reworked our SEO strategy and we saw sustained growth.”<footer class="mt-3 text-sm font-semibold">— Akshay, Founder</footer></div>
+        <div class="p-5 bg-white rounded-2xl shadow-md reveal tilt-card" data-delay="0.09" role="link" tabindex="0" data-href="https://example.com">“Their content team delivered outstanding long-form content that ranks.”<footer class="mt-3 text-sm font-semibold">— Meera, Head of Marketing</footer></div>
+        <div class="p-5 bg-white rounded-2xl shadow-md reveal tilt-card" data-delay="0.12" role="link" tabindex="0" data-href="https://example.com">“Gifting microsite drove brand love and converted at 5%.”<footer class="mt-3 text-sm font-semibold">— Rohan, Product</footer></div>
+      </div>
+    </section>
+
+    <div class="section-gap"></div>
+
+    <!-- DETAILED SEO / OFFERINGS (accordion) -->
+    <section id="seo" class="py-12 bg-white">
+      <div class="max-w-6xl mx-auto reveal text-center">
+        <h2 class="text-2xl font-extrabold">SEO & Technical offerings</h2>
+        <p class="mt-2 text-gray-600">On-page, Off-page, Technical, Emerging SEO, Geo & AEO strategies explained.</p>
+      </div>
+
+      <div class="mt-4 max-w-4xl mx-auto">
+        <div class="space-y-2">
+          <button class="w-full text-left p-3 rounded-lg border flex items-center justify-between focus-ring" data-acc="0">
+            <span><strong>On-page SEO</strong> — keyword mapping, meta, schema</span>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="p-3 rounded-lg border hidden" data-acc-panel="0">We build optimized templates, structured data and content clusters to rank and convert.</div>
+
+          <button class="w-full text-left p-3 rounded-lg border flex items-center justify-between focus-ring" data-acc="1">
+            <span><strong>Off-page SEO</strong> — link building, outreach & PR</span>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="p-3 rounded-lg border hidden" data-acc-panel="1">We run ethical outreach campaigns and build topical authority through content partnerships and PR.</div>
+
+          <button class="w-full text-left p-3 rounded-lg border flex items-center justify-between focus-ring" data-acc="2">
+            <span><strong>Technical SEO</strong> — indexing, sitemaps, performance</span>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="p-3 rounded-lg border hidden" data-acc-panel="2">We fix crawlability, render-blocking resources, and improve Core Web Vitals and structured data.</div>
+
+          <button class="w-full text-left p-3 rounded-lg border flex items-center justify-between focus-ring" data-acc="3">
+            <span><strong>Emerging SEOs</strong> — AI signals & entity SEO</span>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="p-3 rounded-lg border hidden" data-acc-panel="3">We apply AI tooling responsibly to scale content while preserving quality and topical authority.</div>
+
+          <button class="w-full text-left p-3 rounded-lg border flex items-center justify-between focus-ring" data-acc="4">
+            <span><strong>Geo & AEO</strong> — local & app engine optimization</span>
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="p-3 rounded-lg border hidden" data-acc-panel="4">Local SEO, GMB optimization and App Engine optimization plays to increase discoverability across platforms.</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-gap"></div>
+
+    <footer class="py-6 text-center text-sm text-gray-600">
+      <div class="max-w-7xl mx-auto px-4">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+          <div>© <span id="year"></span> Be Eternal — Built with care.</div>
+          <div class="flex items-center gap-3 text-gray-500">
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="Twitter" class="hover:underline">Twitter</a>
+            <a href="https://example.com" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" class="hover:underline">LinkedIn</a>
+            <a href="mailto:hello@beeternal.example" aria-label="Email" class="hover:underline">hello@beeternal.example</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </main>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Be Eternal",
+    "url": "https://yourdomain.example",
+    "logo": "https://yourdomain.example/logo.png"
+  }
+  </script>
+
+  <script>
+    // set year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // reveal with optional stagger via data-delay
+    (function(){
+      const reveals = document.querySelectorAll('.reveal');
+      if('IntersectionObserver' in window){
+        const io = new IntersectionObserver((entries)=>{
+          entries.forEach(entry=>{
+            if(entry.isIntersecting){
+              const el = entry.target;
+              const d = parseFloat(el.getAttribute('data-delay') || '0');
+              el.style.transitionDelay = d + 's';
+              el.classList.add('is-visible');
+            }
+          });
+        },{threshold:0.12});
+        reveals.forEach(r=>io.observe(r));
+      } else { reveals.forEach(r=>{ r.classList.add('is-visible'); }); }
+    })();
+
+    // accordion
+    document.querySelectorAll('[data-acc]').forEach(btn=>{
+      btn.addEventListener('click', ()=>{
+        const i = btn.getAttribute('data-acc');
+        const panel = document.querySelector('[data-acc-panel="'+i+'"]');
+        const isHidden = panel.classList.contains('hidden');
+        document.querySelectorAll('[data-acc-panel]').forEach(p=>p.classList.add('hidden'));
+        if(isHidden) panel.classList.remove('hidden');
+      });
+    });
+
+    // clickable tiles (divs) - open data-href in new tab, avoid inner anchor clicks
+    (function(){
+      document.querySelectorAll('.clickable-tile').forEach(tile=>{
+        tile.addEventListener('click', (e)=>{
+          if(e.target.closest('a')) return; // let real links inside work
+          const url = tile.getAttribute('data-href');
+          if(url) window.open(url, '_blank', 'noopener');
+        });
+        tile.addEventListener('keydown', (e)=>{
+          if(e.key === 'Enter' || e.key === ' '){
+            e.preventDefault();
+            const url = tile.getAttribute('data-href');
+            if(url) window.open(url, '_blank', 'noopener');
+          }
+        });
+      });
+
+      // also enable the smaller case-study/process/testimonial tiles which used role=link
+      document.querySelectorAll('[role="link"][data-href]').forEach(el=>{
+        el.addEventListener('click', (e)=>{ if(e.target.closest('a')) return; const url=el.getAttribute('data-href'); if(url) window.open(url,'_blank','noopener'); });
+        el.addEventListener('keydown',(e)=>{ if(e.key==='Enter' || e.key===' '){ e.preventDefault(); const url=el.getAttribute('data-href'); if(url) window.open(url,'_blank','noopener'); } });
+      });
+    })();
+
+    // Tilt effect for desktop (with mouse-linked inner highlight for glass glow)
+    (function(){
+      if(('ontouchstart' in window) || window.matchMedia('(hover: none)').matches) return; // skip touch
+      const cards = document.querySelectorAll('.tilt-card');
+      cards.forEach(card=>{
+        const inner = card.querySelector('.tilt-inner') || card;
+        const rect = ()=>card.getBoundingClientRect();
+        const max = 10; // degrees (reduced subtlety)
+        function handleMove(e){
+          const r = rect();
+          const x = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width));
+          const y = Math.max(0, Math.min(1, (e.clientY - r.top) / r.height));
+          const rotateY = (x - 0.5) * (max*2) * -1; // flip direction
+          const rotateX = (y - 0.5) * (max*2);
+          inner.style.transform = `perspective(900px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) translateZ(0)`;
+          // update radial highlight position for glass glow
+          card.style.setProperty('--mouse-x', (x*100).toFixed(2) + '%');
+          card.style.setProperty('--mouse-y', (y*100).toFixed(2) + '%');
+        }
+        function handleLeave(){
+          inner.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
+          card.style.setProperty('--mouse-x','50%');
+          card.style.setProperty('--mouse-y','50%');
+        }
+        card.addEventListener('mousemove', handleMove);
+        card.addEventListener('mouseleave', handleLeave);
+        card.addEventListener('mouseenter', ()=>{ card.style.transition = 'transform .15s ease'; });
+        // set default highlight center
+        card.style.setProperty('--mouse-x','50%');
+        card.style.setProperty('--mouse-y','50%');
+      });
+    })();
+  </script>
+</body>
+</html>
